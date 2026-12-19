@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "id": "mcp.io.github.mnemoverse/mcp-memory-server",
+  "name": "io.github.mnemoverse/mcp-memory-server",
+  "displayName": "Mnemoverse Memory",
+  "version": "0.20.0",
+  "versionScheme": "semver",
+  "type": "mcp",
+  "description": "Hosted agent memory that learns from outcomes, with shared rooms. No key: mcp.mnemoverse.com/mcp",
+  "license": "MIT",
+  "targets": [
+    {
+      "agentId": "dsh",
+      "agentVersionRange": null,
+      "versionScheme": "unknown",
+      "compatibilityStatus": "unknown",
+      "compatibilityNote": "Discovery only. No agent compatibility range declared."
+    }
+  ],
+  "mcpDetails": {
+    "registryType": "npm",
+    "identifier": "@mnemoverse/mcp-memory-server",
+    "transport": "stdio",
+    "remotes": [
+      {
+        "url": "https://mcp.mnemoverse.com/mcp",
+        "transport": "streamable-http"
+      }
+    ]
+  },
+  "distributions": [
+    {
+      "id": "npm",
+      "type": "npm-pkg",
+      "url": "https://www.npmjs.com/package/@mnemoverse/mcp-memory-server",
+      "registry": "npm",
+      "version": "0.20.0",
+      "name": "npm package"
+    },
+    {
+      "id": "remote",
+      "type": "mcp-endpoint",
+      "url": "https://mcp.mnemoverse.com/mcp",
+      "install": {
+        "type": "api",
+        "url": "https://mcp.mnemoverse.com/mcp"
+      },
+      "name": "remote mcp endpoint"
+    }
+  ],
+  "links": {
+    "repository": "https://github.com/mnemoverse/mcp-memory-server",
+    "homepage": "https://mnemoverse.com"
+  },
+  "lifecycle": {
+    "status": "active"
+  },
+  "createdAt": "2026-12-19T16:56:44Z"
+}
